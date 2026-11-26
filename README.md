@@ -3,7 +3,7 @@
 # 🃏 KARTU SIJI - THE GAME 🃏
 
 ### *Mas Muza & Sahra Cantik Battlefield*
-### *Version 2.0*
+### *Version 2.0 (Entirely Vibe Code)*
 
 **Fast. Loud. Friendship-testing.**
 A free online card game for 2 to 4 players. Make a room, send the link, and let the battle begin.
